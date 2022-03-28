@@ -4,9 +4,9 @@
 mongodump --uri 'mongodb://localhost:27017' --db manager --out .
 ```
 
-#### MongoDB import database
+#### MongoDB restore database
 ```
-mongoimport --db manager --collection manager
+mongorestore -d manager -c manager manager.bson
 ```
 
 #### list databases, drop database
